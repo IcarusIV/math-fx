@@ -1,4 +1,3 @@
-[readme.txt](https://github.com/user-attachments/files/36250633/readme.txt)
 parameter driver math solution
 
 set the left side parameters, set add, multiply, or reciprocal to true, 
